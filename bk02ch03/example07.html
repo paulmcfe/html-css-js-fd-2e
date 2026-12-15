@@ -2,7 +2,7 @@
 <html lang="en">
     <head>
         <meta charset="utf-8">
-        <title>Example 7: The &lt;audio&gt; Tag</title>
+        <title>Example 7: The &lt;source&gt; Tag for Video</title>
     </head>
     <style>
         body {
@@ -11,10 +11,15 @@
         }
     </style>
     <body>
-        <audio src="audio/jabberwocky.mp3"
-            autoplay
-            controls
-            loop
-        </audio>
+        <video poster="images/bear.webp"
+               width="640"
+               height="480"
+               controls>
+            <source src="videos/bear.mp4"
+                    type="video/mp4">
+            <source src="videos/bear.webm"
+                    type="video/webm">
+        </video>
+
     </body>
 </html>
